@@ -1,0 +1,14 @@
+# Firebase
+firebase-admin
+
+# PostgreSQL
+psycopg2-binary
+SQLAlchemy
+
+# Web application
+streamlit
+altair
+
+# Data analysis
+pandas
+numpy
